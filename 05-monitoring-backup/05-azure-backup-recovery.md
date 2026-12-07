@@ -2,7 +2,7 @@
 
 > **Exam domain:** Monitor and maintain Azure resources (**10–15%**, skills measured as of April 17, 2026).
 > **Official skills covered:** Create a Recovery Services vault · Create an Azure Backup vault · Create and configure a backup policy · Perform backup and restore operations by using Azure Backup · Configure Azure Site Recovery for Azure resources · Perform a failover to a secondary region by using Site Recovery · Configure and interpret reports and alerts for backups.
-> Metrics, logs, KQL and alerting fundamentals are in [log-analytics-kql.md](log-analytics-kql.md). Storage-native protection (soft delete, versioning, snapshots) is in [../02-storage-accounts/lifecycle-migration.md](../02-storage-accounts/lifecycle-migration.md).
+> Metrics, logs, KQL and alerting fundamentals are in [05-log-analytics-kql.md](05-log-analytics-kql.md). Storage-native protection (soft delete, versioning, snapshots) is in [../02-storage-accounts/02-lifecycle-migration.md](../02-storage-accounts/02-lifecycle-migration.md).
 
 ---
 

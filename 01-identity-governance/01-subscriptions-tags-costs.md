@@ -2,7 +2,7 @@
 
 > **Exam domain:** Manage Azure identities and governance (**20–25%**, skills measured as of April 17, 2026).
 > **Official skills covered:** Apply and manage tags on resources · Manage resource groups · Manage subscriptions · Manage costs by using alerts, budgets, and Azure Advisor recommendations.
-> RBAC, Policy, locks and management groups are in [rbac-policies.md](rbac-policies.md). Moving resources between RGs and subscriptions is in [../03-compute-virtual-machines/vm-management-availability.md](../03-compute-virtual-machines/vm-management-availability.md#7-move-a-vm-rg--subscription--region).
+> RBAC, Policy, locks and management groups are in [01-rbac-policies.md](01-rbac-policies.md). Moving resources between RGs and subscriptions is in [../03-compute-virtual-machines/03-vm-management-availability.md](../03-compute-virtual-machines/03-vm-management-availability.md#7-move-a-vm-rg--subscription--region).
 
 ---
 
@@ -50,7 +50,7 @@ Remove-AzResourceGroup -Name rg-app-dev -Force
 |---|---|
 | **Switch context** | `az account set -s <id|name>` / `Set-AzContext -Subscription <id>` |
 | **Rename** | Portal, or `az account subscription rename`. Needs Owner or Contributor on the subscription |
-| **Move under a management group** | See [rbac-policies.md](rbac-policies.md#5-management-groups) |
+| **Move under a management group** | See [01-rbac-policies.md](01-rbac-policies.md#5-management-groups) |
 | **Register a resource provider** | `az provider register -n Microsoft.ContainerInstance`. Error `MissingSubscriptionRegistration` → the provider isn't registered |
 | **Quotas** | Per **region** and **VM family (vCPU)**, plus public IPs and more. Request increases in **Quotas** (portal), or with `az quota` / a support request |
 | **Billing ownership transfer** | Moves **who pays**, between accounts or agreement types. RBAC usually stays when the tenant doesn't change |

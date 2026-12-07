@@ -2,7 +2,7 @@
 
 > **Exam domain:** Monitor and maintain Azure resources (**10–15%**, skills measured as of April 17, 2026).
 > **Official skills covered:** Interpret metrics in Azure Monitor · Configure log settings in Azure Monitor · Query and analyze logs in Azure Monitor · Set up alert rules, action groups, and alert processing rules in Azure Monitor · Configure and interpret monitoring of virtual machines, storage accounts, and networks by using Azure Monitor Insights · Use Azure Network Watcher and Connection Monitor.
-> Backup and Site Recovery are in [azure-backup-recovery.md](azure-backup-recovery.md). Network Watcher diagnostics (IP flow verify, next hop, NSG diagnostics, VNet flow logs) are covered in depth in [../04-virtual-networking/vnet-peering-routing.md](../04-virtual-networking/vnet-peering-routing.md).
+> Backup and Site Recovery are in [05-azure-backup-recovery.md](05-azure-backup-recovery.md). Network Watcher diagnostics (IP flow verify, next hop, NSG diagnostics, VNet flow logs) are covered in depth in [../04-virtual-networking/04-vnet-peering-routing.md](../04-virtual-networking/04-vnet-peering-routing.md).
 
 ---
 

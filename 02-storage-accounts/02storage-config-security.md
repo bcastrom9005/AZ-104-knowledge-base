@@ -2,7 +2,7 @@
 
 > **Exam domain:** Implement and manage storage (**15–20%**, skills measured as of April 17, 2026).
 > **Official skills covered:** Configure Azure Storage firewalls and virtual networks · Create and use shared access signature (SAS) tokens · Configure stored access policies · Manage access keys · Configure identity-based access for Azure Files · Create and configure storage accounts · Configure Azure Storage redundancy · Configure storage account encryption.
-> Object replication, tiers, data protection (soft delete, versioning, snapshots), lifecycle management, file shares/containers and AzCopy/Storage Explorer are in [lifecycle-migration.md](lifecycle-migration.md). Private endpoints vs service endpoints (deep dive) are in [../04-virtual-networking/private-endpoints-vs-service-endpoints.md](../04-virtual-networking/private-endpoints-vs-service-endpoints.md).
+> Object replication, tiers, data protection (soft delete, versioning, snapshots), lifecycle management, file shares/containers and AzCopy/Storage Explorer are in [02-lifecycle-migration.md](02-lifecycle-migration.md). Private endpoints vs service endpoints (deep dive) are in [../04-virtual-networking/04-private-endpoints-vs-service-endpoints.md](../04-virtual-networking/04-private-endpoints-vs-service-endpoints.md).
 
 ---
 
@@ -58,7 +58,7 @@ Set-AzStorageAccount -ResourceGroupName rg-storage -Name stlegacy01 -UpgradeToSt
 - **"Store NFS file shares"** → **Premium FileStorage**. For NFS on blobs, use GPv2/BlockBlob **with HNS**.
 - **"Change the storage account from Standard to Premium"** → **not possible**. Create a new account and use AzCopy.
 - **"Queues/tables on a Premium account"** → only **Standard GPv2** supports queues and tables.
-- **Archive tier** isn't supported on **ZRS, GZRS or RA-GZRS** accounts (only LRS, GRS, RA-GRS) or on Premium accounts. A scenario such as "Archive blobs in a ZRS account" is a trap. See [lifecycle-migration.md](lifecycle-migration.md).
+- **Archive tier** isn't supported on **ZRS, GZRS or RA-GZRS** accounts (only LRS, GRS, RA-GRS) or on Premium accounts. A scenario such as "Archive blobs in a ZRS account" is a trap. See [02-lifecycle-migration.md](02-lifecycle-migration.md).
 
 ---
 

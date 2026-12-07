@@ -1,7 +1,7 @@
 # VNets, Peering, Routing (UDR) & Network Security
 
 > **Exam domain:** Implement and manage virtual networking (**15–20%**, skills measured as of April 17, 2026).
-> **Skills covered:** Create/configure VNets & subnets · Create/configure VNet peering · Configure public IPs · Configure UDRs · Troubleshoot network connectivity · Create/configure NSGs & ASGs · Evaluate effective security rules · Implement Azure Bastion · Service/private endpoints (see [private-endpoints-vs-service-endpoints.md](private-endpoints-vs-service-endpoints.md))
+> **Skills covered:** Create/configure VNets & subnets · Create/configure VNet peering · Configure public IPs · Configure UDRs · Troubleshoot network connectivity · Create/configure NSGs & ASGs · Evaluate effective security rules · Implement Azure Bastion · Service/private endpoints (see [04-private-endpoints-vs-service-endpoints.md](04-private-endpoints-vs-service-endpoints.md))
 
 ---
 
@@ -344,7 +344,7 @@ az network bastion ssh -g rg-net -n bas-hub --target-resource-id <vmResourceId> 
 
 Network Watcher is enabled **automatically per region** when you create a VNet. Its resource group is `NetworkWatcherRG`.
 
-> Connection Monitor setup, Network Insights and the full "which tool?" matrix are in [../05-monitoring-backup/log-analytics-kql.md](../05-monitoring-backup/log-analytics-kql.md#7-network-watcher--connection-monitor) (Domain 5 skill: *Use Azure Network Watcher and Connection Monitor*).
+> Connection Monitor setup, Network Insights and the full "which tool?" matrix are in [../05-monitoring-backup/05-log-analytics-kql.md](../05-monitoring-backup/05-log-analytics-kql.md#7-network-watcher--connection-monitor) (Domain 5 skill: *Use Azure Network Watcher and Connection Monitor*).
 
 | Tool | Question it answers | Exam keyword |
 |---|---|---|

@@ -2,7 +2,7 @@
 
 > **Exam domain:** Manage Azure identities and governance (**20–25%**, skills measured as of April 17, 2026).
 > **Official skills covered:** Manage built-in Azure roles · Assign roles at different scopes · Interpret access assignments · Implement and manage Azure Policy · Configure resource locks · Configure management groups.
-> Tags, resource groups, subscriptions and cost management are in [subscriptions-tags-costs.md](subscriptions-tags-costs.md).
+> Tags, resource groups, subscriptions and cost management are in [01-subscriptions-tags-costs.md](01-subscriptions-tags-costs.md).
 
 ---
 

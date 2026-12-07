@@ -1,7 +1,7 @@
 # Private Endpoints vs. Service Endpoints (+ Private Link & DNS)
 
 > **Exam domain:** Implement and manage virtual networking (**15–20%**, skills measured as of April 17, 2026) → *Configure secure access to virtual networks*.
-> **Skills covered:** Configure service endpoints for Azure PaaS · Configure private endpoints for Azure PaaS. This topic also overlaps with Storage → *Configure storage account network access* (see [../02-storage-accounts/storage-config-security.md](../02-storage-accounts/storage-config-security.md)).
+> **Skills covered:** Configure service endpoints for Azure PaaS · Configure private endpoints for Azure PaaS. This topic also overlaps with Storage → *Configure storage account network access* (see [../02-storage-accounts/02storage-config-security.md](../02-storage-accounts/02storage-config-security.md)).
 
 ---
 

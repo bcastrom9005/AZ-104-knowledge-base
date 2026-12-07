@@ -6,7 +6,7 @@
 > - Create and configure a file share in Azure Storage · Create and configure a container in Blob Storage · Configure storage tiers.
 > - Configure soft delete for blobs and containers · Configure snapshots and soft delete for Azure Files · Configure blob lifecycle management · Configure blob versioning.
 >
-> Account creation, redundancy, network, SAS, keys, encryption and identity-based access for Files are in [storage-config-security.md](storage-config-security.md).
+> Account creation, redundancy, network, SAS, keys, encryption and identity-based access for Files are in [02storage-config-security.md](02storage-config-security.md).
 
 ---
 
@@ -434,7 +434,7 @@ sudo mount -t nfs stpremfiles01.file.core.windows.net:/stpremfiles01/linuxdata /
 - **"Users must restore their own deleted files from Windows Explorer"** → **share snapshots** (Previous Versions).
 - **"Protect against accidental share deletion"** → **share soft delete**, plus a CanNotDelete lock on the account.
 - **"NFS share on a GPv2 standard account"** → not possible. Use **Premium FileStorage** (SSD).
-- **"Mount fails from home office"** → **port 445** is blocked. See [storage-config-security.md §8](storage-config-security.md#8-identity-based-access-for-azure-files-smb).
+- **"Mount fails from home office"** → **port 445** is blocked. See [02storage-config-security.md §8](02storage-config-security.md#8-identity-based-access-for-azure-files-smb).
 
 ---
 
