@@ -6,7 +6,7 @@ Basic study guides only scratch the surface. This repository focuses on **real-w
 
 > **Quick start:**
 > 1. Read the [Exam Traps Cheatsheet](exam-traps-cheatsheet.md) first, to see what the exam actually tests.
-> 2. Then go deep on each domain, ordered by weight.
+> 2. Then go deep on each domain, ordered by weight, and track each official skill, lab and practice score in the [Study Progress Tracker](study-progress.md).
 > 3. Re-read the cheatsheet the day before the exam.
 
 ---
@@ -19,6 +19,7 @@ The content follows the official **Microsoft AZ-104 Exam Study Guide (Skills Mea
 AZ-104-knowledge-base/
 ├── README.md                       # This file: index, domain map, date-sensitive facts
 ├── exam-traps-cheatsheet.md        # ~150 "scenario → answer" traps + numbers to memorize
+├── study-progress.md               # Checklist: 82 official skills, labs, practice scores, weak topics
 ├── CLAUDE.MD                       # Authoring rules for AI assistants (scope, style, sources)
 ├── 01-identity-governance/         # Entra ID, Hybrid Sync, RBAC, Azure Policy, Subscriptions, Costs
 │   ├── 01-entra-id-hybrid-sync.md
@@ -52,6 +53,7 @@ AZ-104-knowledge-base/
 | 4 | **Implement and manage virtual networking** | **15–20%** | [04-vnet-peering-routing.md](04-virtual-networking/04-vnet-peering-routing.md) · [04-load-balancing-dns.md](04-virtual-networking/04-load-balancing-dns.md) · [04-private-endpoints-vs-service-endpoints.md](04-virtual-networking/04-private-endpoints-vs-service-endpoints.md) | ~1,010 |
 | 5 | **Monitor and maintain Azure resources** | **10–15%** | [05-log-analytics-kql.md](05-monitoring-backup/05-log-analytics-kql.md) · [05-azure-backup-recovery.md](05-monitoring-backup/05-azure-backup-recovery.md) | ~940 |
 | — | **Cross-domain review** | — | [exam-traps-cheatsheet.md](exam-traps-cheatsheet.md) | ~300 |
+| — | **Progress tracking** | — | [study-progress.md](study-progress.md) | ~290 |
 
 **Suggested study order (by weight and dependency):**
 1. Identity & Governance. RBAC, Policy and scopes appear in every other domain.
@@ -234,7 +236,7 @@ Azure changes faster than question banks. If an answer option relies on one of t
 
 ## 📚 How to Study with This Base
 
-1. **Per domain:** read the file, then **re-type the CLI/PowerShell snippets in a sandbox subscription**. The exam has fill-in-the-command and drag-and-drop questions.
+1. **Per domain:** read the file, then **re-type the CLI/PowerShell snippets in a sandbox subscription**. The exam has fill-in-the-command and drag-and-drop questions. Tick each skill and lab in [study-progress.md](study-progress.md) as you finish it.
 2. **After each domain:** cover the answers in the [cheatsheet](exam-traps-cheatsheet.md) section for that domain and answer each scenario aloud. Then take a **domain-specific practice test** (e.g., Tutorials Dojo).
 3. **Labs that pay off most:**
    - Peering + UDR + NVA.
